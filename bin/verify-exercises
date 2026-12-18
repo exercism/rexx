@@ -16,7 +16,7 @@
 # .meta/config.json file, or possibly inferred from the exercise's directory name.
 
 # Example:
-# ./bin/test
+# ./bin/verify-exercises
 
 verify_concept_exercise() {
     return 0

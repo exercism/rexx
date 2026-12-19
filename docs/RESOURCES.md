@@ -22,6 +22,7 @@ The Rexx language was first conceived in 1979 with the mainframe as its target p
 
 ### Other
 - [Rexx Language Association](https://www.rexxla.org/index.srsp)
+- [RexxInfo.org](https://rexxinfo.org/index.html)
 
 ## Books
 - [The REXX Language - Mike Cowlishaw](https://www.amazon.com.au/Rexx-Language-Pb-Michail-Cowlishaw/dp/0137806515)

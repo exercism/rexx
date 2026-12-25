@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "ocr-numbers.rexx"
+      "ocr-numbers.rexx",
+      "ocr-numbers-toplevel.rexx"
     ],
     "test": [
       "ocr-numbers-check.rexx"

@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "reverse-string.rexx"
+      "reverse-string.rexx",
+      "reverse-string-toplevel.rexx"
     ],
     "test": [
       "reverse-string-check.rexx"

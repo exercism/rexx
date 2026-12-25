@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "beer-song.rexx"
+      "beer-song.rexx",
+      "beer-song-toplevel.rexx"
     ],
     "test": [
       "beer-song-check.rexx"

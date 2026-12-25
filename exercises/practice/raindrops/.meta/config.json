@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "raindrops.rexx"
+      "raindrops.rexx",
+      "raindrops-toplevel.rexx"
     ],
     "test": [
       "raindrops-check.rexx"

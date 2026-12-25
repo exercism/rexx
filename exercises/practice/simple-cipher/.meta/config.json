@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "simple-cipher.rexx"
+      "simple-cipher.rexx",
+      "simple-cipher-toplevel.rexx"
     ],
     "test": [
       "simple-cipher-check.rexx"

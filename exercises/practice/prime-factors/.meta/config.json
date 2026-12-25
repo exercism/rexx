@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "prime-factors.rexx"
+      "prime-factors.rexx",
+      "prime-factors-toplevel.rexx"
     ],
     "test": [
       "prime-factors-check.rexx"

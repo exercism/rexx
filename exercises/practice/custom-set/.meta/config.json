@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "custom-set.rexx"
+      "custom-set.rexx",
+      "custom-set-toplevel.rexx"
     ],
     "test": [
       "custom-set-check.rexx"

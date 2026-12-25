@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "all-your-base.rexx"
+      "all-your-base.rexx",
+      "all-your-base-toplevel.rexx"
     ],
     "test": [
       "all-your-base-check.rexx"

@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "leap.rexx"
+      "leap.rexx",
+      "leap-toplevel.rexx"
     ],
     "test": [
       "leap-check.rexx"

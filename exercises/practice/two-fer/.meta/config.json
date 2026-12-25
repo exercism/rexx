@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "two-fer.rexx"
+      "two-fer.rexx",
+      "two-fer-toplevel.rexx"
     ],
     "test": [
       "two-fer-check.rexx"

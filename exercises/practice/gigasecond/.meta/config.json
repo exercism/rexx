@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "gigasecond.rexx"
+      "gigasecond.rexx",
+      "gigasecond-toplevel.rexx"
     ],
     "test": [
       "gigasecond-check.rexx"

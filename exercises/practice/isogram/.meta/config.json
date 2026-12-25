@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "isogram.rexx"
+      "isogram.rexx",
+      "isogram-toplevel.rexx"
     ],
     "test": [
       "isogram-check.rexx"

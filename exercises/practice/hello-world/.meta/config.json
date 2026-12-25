@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "hello-world.rexx"
+      "hello-world.rexx",
+      "hello-world-toplevel.rexx"
     ],
     "test": [
       "hello-world-check.rexx"

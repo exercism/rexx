@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "strain.rexx"
+      "strain.rexx",
+      "strain-toplevel.rexx"
     ],
     "test": [
       "strain-check.rexx"

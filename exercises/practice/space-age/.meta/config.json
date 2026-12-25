@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "space-age.rexx"
+      "space-age.rexx",
+      "space-age-toplevel.rexx"
     ],
     "test": [
       "space-age-check.rexx"

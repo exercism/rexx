@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "word-count.rexx"
+      "word-count.rexx",
+      "word-count-toplevel.rexx"
     ],
     "test": [
       "word-count-check.rexx"

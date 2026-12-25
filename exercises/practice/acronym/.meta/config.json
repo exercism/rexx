@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "acronym.rexx"
+      "acronym.rexx",
+      "acronym-toplevel.rexx"
     ],
     "test": [
       "acronym-check.rexx"

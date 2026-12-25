@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "nucleotide-count.rexx"
+      "nucleotide-count.rexx",
+      "nucleotide-count-toplevel.rexx"
     ],
     "test": [
       "nucleotide-count-check.rexx"

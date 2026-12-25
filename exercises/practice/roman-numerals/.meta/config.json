@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "roman-numerals.rexx"
+      "roman-numerals.rexx",
+      "roman-numerals-toplevel.rexx"
     ],
     "test": [
       "roman-numerals-check.rexx"

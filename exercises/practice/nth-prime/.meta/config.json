@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "nth-prime.rexx"
+      "nth-prime.rexx",
+      "nth-prime-toplevel.rexx"
     ],
     "test": [
       "nth-prime-check.rexx"

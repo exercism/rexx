@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "rotational-cipher.rexx"
+      "rotational-cipher.rexx",
+      "rotational-cipher-toplevel.rexx"
     ],
     "test": [
       "rotational-cipher-check.rexx"

@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "matrix.rexx"
+      "matrix.rexx",
+      "matrix-toplevel.rexx"
     ],
     "test": [
       "matrix-check.rexx"

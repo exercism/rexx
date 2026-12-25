@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "sieve.rexx"
+      "sieve.rexx",
+      "sieve-toplevel.rexx"
     ],
     "test": [
       "sieve-check.rexx"

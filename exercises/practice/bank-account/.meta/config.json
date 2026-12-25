@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "bank-account.rexx"
+      "bank-account.rexx",
+      "bank-account-toplevel.rexx"
     ],
     "test": [
       "bank-account-check.rexx"

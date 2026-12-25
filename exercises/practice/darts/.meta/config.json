@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "darts.rexx"
+      "darts.rexx",
+      "darts-toplevel.rexx"
     ],
     "test": [
       "darts-check.rexx"

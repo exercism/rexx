@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "accumulate.rexx"
+      "accumulate.rexx",
+      "accumulate-toplevel.rexx"
     ],
     "test": [
       "accumulate-check.rexx"

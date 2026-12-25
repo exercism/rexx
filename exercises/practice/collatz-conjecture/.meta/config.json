@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "collatz-conjecture.rexx"
+      "collatz-conjecture.rexx",
+      "collatz-conjecture-toplevel.rexx"
     ],
     "test": [
       "collatz-conjecture-check.rexx"

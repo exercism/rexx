@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "hamming.rexx"
+      "hamming.rexx",
+      "hamming-toplevel.rexx"
     ],
     "test": [
       "hamming-check.rexx"

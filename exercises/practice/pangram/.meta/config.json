@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "pangram.rexx"
+      "pangram.rexx",
+      "pangram-toplevel.rexx"
     ],
     "test": [
       "pangram-check.rexx"

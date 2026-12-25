@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "sublist.rexx"
+      "sublist.rexx",
+      "sublist-toplevel.rexx"
     ],
     "test": [
       "sublist-check.rexx"

@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "rna-transcription.rexx"
+      "rna-transcription.rexx",
+      "rna-transcription-toplevel.rexx"
     ],
     "test": [
       "rna-transcription-check.rexx"

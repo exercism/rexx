@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "high-scores.rexx"
+      "high-scores.rexx",
+      "high-scores-toplevel.rexx"
     ],
     "test": [
       "high-scores-check.rexx"

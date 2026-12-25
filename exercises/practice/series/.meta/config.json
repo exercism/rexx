@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "series.rexx"
+      "series.rexx",
+      "series-toplevel.rexx"
     ],
     "test": [
       "series-check.rexx"

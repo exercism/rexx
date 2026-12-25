@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "clock.rexx"
+      "clock.rexx",
+      "clock-toplevel.rexx"
     ],
     "test": [
       "clock-check.rexx"

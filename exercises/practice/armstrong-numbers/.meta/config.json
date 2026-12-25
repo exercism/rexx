@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "armstrong-numbers.rexx"
+      "armstrong-numbers.rexx",
+      "armstrong-numbers-toplevel.rexx"
     ],
     "test": [
       "armstrong-numbers-check.rexx"

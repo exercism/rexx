@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "proverb.rexx"
+      "proverb.rexx",
+      "proverb-toplevel.rexx"
     ],
     "test": [
       "proverb-check.rexx"

@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "difference-of-squares.rexx"
+      "difference-of-squares.rexx",
+      "difference-of-squares-toplevel.rexx"
     ],
     "test": [
       "difference-of-squares-check.rexx"

@@ -4,7 +4,8 @@
   ],
   "files": {
     "solution": [
-      "triangle.rexx"
+      "triangle.rexx",
+      "triangle-toplevel.rexx"
     ],
     "test": [
       "triangle-check.rexx"

@@ -36,7 +36,7 @@ select
     outtests = SUBSTR(outtests, 1, LENGTH(outtests) - 2)
     json = ,
       '{' || EOL || ,
-      '  "version": 3,' || EOL || ,
+      '  "features": { "tests": ["results_per_test", "task_ids"] },' || EOL || ,
       '  "status": "' || status || '",' || EOL || ,
       '  "message": null,' || EOL || ,
       '  "tests": [' || EOL || ,

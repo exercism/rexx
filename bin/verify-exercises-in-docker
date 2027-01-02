@@ -26,6 +26,8 @@ copy_example_or_examplar_to_solution() {
     jq -r '[.files.solution, .files.exemplar // .files.example] | transpose | map(select(.[0] and .[1]))[][]' .meta/config.json \
     | while read -r dst; read -r src; do
         cp "${src}" "${dst}"
+        [[ -f "${src%.*}-toplevel.${src##*.}" ]] \
+            && cp "${src%.*}-toplevel.${src##*.}" "${dst%.*}-toplevel.${dst##*.}"
     done
 }
 
